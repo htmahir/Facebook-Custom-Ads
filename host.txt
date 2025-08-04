@@ -12,3 +12,15 @@
 127.0.0.1 securepubads.g.doubleclick.net
 127.0.0.1 googleads.g.doubleclick.net
 127.0.0.1 analytics.facebook.com
+0.0.0.0 graph.facebook.com
+0.0.0.0 graph.instagram.com
+0.0.0.0 ads.ak.facebook.com
+0.0.0.0 connect.facebook.net
+0.0.0.0 edge-mqtt.facebook.com
+0.0.0.0 star.c10r.facebook.com
+0.0.0.0 star-mini.c10r.facebook.com
+0.0.0.0 events.facebook.com
+0.0.0.0 pixel.facebook.com
+0.0.0.0 business.facebook.com
+0.0.0.0 securepubads.g.doubleclick.net
+0.0.0.0 video.xx.fbcdn.net
